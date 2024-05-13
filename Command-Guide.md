@@ -8,18 +8,35 @@ Commands List :
 
 <br>
 
+## Common Command Option :-
+This Options are Common between AI, Web, and Document Command
+
+Reset-Session Option, Example [Here](https://github.com/ZeyoYT/AiLama/wiki/Command-Guide/_edit#reset-session-option--)
+<br>
+Model Option, Example [Here](https://github.com/ZeyoYT/AiLama/wiki/Command-Guide/_edit#model-option--)
+<br>
+Ephemeral Option, Example [Here](https://github.com/ZeyoYT/AiLama/wiki/Command-Guide/_edit#ephemeral-option--)
+
+<br>
+
 ## Ai Command
 
 This Command is used to for Getting AI Response from Ollama
 
 <br>
+
 Syntax :-
 
 `/ai ask: <query> model: <model_name> web: <TRUE|FALSE> ephemeral: <TRUE|FALSE> url: <URL> reset-session: <TRUE|FALSE>`
 
+Simple Example :- 
+
+`/ai ask: write a essay on rain`
+
 <br>
 
 Command Options :-
+   - Ask ( Required Option )
    - Model
    - Web ( Requires [SearXNG](https://github.com/searxng/searxng) )
    - Ephemeral
@@ -108,3 +125,73 @@ Example :
 `/ai ask:what is my name reset-session:TRUE`
 
 <br>
+
+## Web Command
+This command is Used for Searching the Web for updated content
+
+<br>
+
+Syntax :-
+
+`/web search:<query> instructions:<instructions> limit:<limit> ephemeral:<TRUE|FALSE> model:<model_name> reset-session:<TRUE|FALSE>`
+
+Simple Example :-
+
+
+`/web search: what is the time in india`
+
+
+<br>
+
+> **Note** : Requires [SearXNG](https://github.com/searxng/searxng) with JSON Format Enabled
+
+<br>
+
+Command Options :-
+   - Search ( Required Option )
+   - Instructions
+   - Limit 
+   - Ephemeral
+   - Model
+   - Reset-Session
+
+<br>
+
+### Instructions Option :-
+Used to provide Additional Instructions to AI for more sophisticated result
+
+<br>
+
+> - Instruction Option will not affect the searching of web, it would affect the content got from searching
+> - By Default, if no instruction is provided the Search Query would be the Instruction
+
+<br>
+
+Syntax :
+`/web search: <query> instruction: <Instructions>`
+
+Example :
+`/web search:what is the time in india instruction:Provide date and time both`
+
+<br>
+
+### Limit Option :-
+Defines the Number of web Results to Scrape
+
+<br>
+
+> - By Default only the first web result is scraped, using this option you can define how many results you want to use for context
+> - Max is 10, and Default value is 1
+
+<br>
+
+Syntax :
+`/web search: <query> limit: <Number>`
+
+Example :
+`/web search:what is the time in india limit:4`
+
+<br>
+
+
+    
