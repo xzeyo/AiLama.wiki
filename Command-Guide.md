@@ -243,4 +243,45 @@ Example :
 
 <br>
 
-    
+## Image Command
+This command is Used for generating Image using Automatic1111
+
+<br>
+
+Syntax :-
+
+`/image prompt:<attachment> improve_prompt:<TRUE|FALSE>`
+
+Simple Example :-
+
+`/image prompt: Owl`
+
+<br>
+
+> **Note** : the image is generated in resolution of 512x512
+
+<br>
+
+Command Options :-
+   - Prompt ( Required Option )
+   - Improve_Prompt
+   - Ephemeral
+
+<br>
+
+### Improve Prompt Option :-
+This Option will improve the user prompt by using AI
+
+<br>
+
+> **Note** : While using this option, it may slow down the response from the bot
+
+<br>
+
+Syntax :
+`/image prompt: <prompt> improve_prompt: <TRUE|FALSE>`
+
+Example :
+`/image prompt:owl sitting on a branch of tree improve_prompt: TRUE`
+
+<br>
