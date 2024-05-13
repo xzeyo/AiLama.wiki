@@ -193,5 +193,54 @@ Example :
 
 <br>
 
+## Document Command
+This command is Used for RAG, basically you can use a document and use it as a context
+
+<br>
+
+Syntax :-
+
+`/document document:<attachment> instructions:<instructions> ephemeral:<TRUE|FALSE> model:<model_name> reset-session:<TRUE|FALSE>`
+
+Simple Example :-
+
+
+`/document document: Sample.txt`
+
+> Sample.txt : hello my name is AiLama
+
+<br>
+
+> **Note** : Some Documents like video files wont work
+
+<br>
+
+Command Options :-
+   - Document ( Required Option )
+   - Instructions
+   - Ephemeral
+   - Model
+   - Reset-Session
+
+<br>
+
+### Instructions Option :-
+Used to provide Additional Instructions to AI for more sophisticated result
+
+<br>
+
+> **Note** : If No Instruction is Provided, the Default Instruction is `Summarize it and also show the actual content without modification`
+
+<br>
+
+Syntax :
+`/document document: <attachment> instruction: <Instructions>`
+
+Example :
+`/document document:Sample.txt instruction:what is the name provided in the document`
+
+> Sample.txt Content : Hello my name is AiLama
+
+<br>
 
     
