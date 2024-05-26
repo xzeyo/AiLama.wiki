@@ -151,6 +151,7 @@ Command Options :-
    - Search ( Required Option )
    - Instructions
    - Limit 
+   - For-Image
    - Ephemeral
    - Model
    - Reset-Session
@@ -172,6 +173,23 @@ Syntax :
 
 Example :
 `/web search:what is the time in india instruction:Provide date and time both`
+
+<br>
+
+### For-Image Option :-
+Search for Images only
+
+<br>
+
+> - By Default only the first image result is shown, but Limit option can be used to fetch up-to 10 images
+
+<br>
+
+Syntax :
+`/web search: <query> for-image: <TRUE|FALSE>`
+
+Example :
+`/web search:cat for-image:TRUE`
 
 <br>
 
